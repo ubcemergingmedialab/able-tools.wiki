@@ -1,0 +1,1 @@
+Google Seurat is a tool for compressing entire scenes into an easily renderable format that can run on mobile platoforms
