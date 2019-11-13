@@ -39,4 +39,4 @@ Actually building a Seurat mesh comes in three phases:
   * Click the Apply button at the bottom of the panel.
 4. Drag "OutputMesh.obj" into the scene, and apply your new material to it. If all goes well, a camera placed in the center of the cube should show the desired view. 
 
-
+The unity plugin documentation has advice on improving output quality - https://github.com/googlevr/seurat-unity-plugin
